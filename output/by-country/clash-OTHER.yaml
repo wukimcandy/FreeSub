@@ -5,18 +5,20 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  server: 188.114.99.137
-  port: 80
+  server: cloudflare.19931110.xyz
+  port: 443
   udp: true
-  type: vmess
-  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: 92bc7ca2-cc42-4894-aea9-a0c3907b2dd6
+  tls: true
+  servername: audit-opt-roommate-trademarks.trycloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /ws
+    path: /vl-92bc7ca2
     headers:
-      Host: vmess.lbw666.dpdns.org
+      Host: audit-opt-roommate-trademarks.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select

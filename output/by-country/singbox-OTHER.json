@@ -4,17 +4,25 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🌐 其他地区 (Other) 01 - xiaohe",
-      "server": "188.114.99.137",
-      "server_port": 80,
-      "uuid": "0cf6d970-3f1d-4aae-a989-92a8f76ae3db",
-      "security": "auto",
+      "server": "cloudflare.19931110.xyz",
+      "server_port": 443,
+      "uuid": "92bc7ca2-cc42-4894-aea9-a0c3907b2dd6",
+      "tls": {
+        "enabled": true,
+        "server_name": "audit-opt-roommate-trademarks.trycloudflare.com",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
       "transport": {
         "type": "ws",
-        "path": "/ws",
+        "path": "/vl-92bc7ca2",
         "headers": {
-          "Host": "vmess.lbw666.dpdns.org"
+          "Host": "audit-opt-roommate-trademarks.trycloudflare.com"
         }
       }
     },
