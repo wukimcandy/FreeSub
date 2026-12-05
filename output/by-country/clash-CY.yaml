@@ -18,7 +18,7 @@ proxies:
   servername: 6a51dft.fi15.nodegate.club
   client-fingerprint: firefox
 - name: 🇨🇾 塞浦路斯 (Cyprus) 02 - xiaohe
-  server: df1fa7t.fi6.hopnode.icu
+  server: 185.255.115.31
   port: 443
   udp: true
   type: vless
