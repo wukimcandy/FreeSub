@@ -5,6 +5,26 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 222.167.237.236
+  port: 443
+  udp: true
+  type: vless
+  uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
+  tls: true
+  servername: tansy-crest.cdn.cachefleet.com
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 3fa1cdac1830d911
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: 187.55.172.172
   port: 443
   udp: true
@@ -15,14 +35,17 @@ proxies:
   servername: news.cityguide.site
   skip-cert-verify: false
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 130.49.189.158
-  port: 43558
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 81.177.219.9
+  port: 443
   udp: true
-  type: ss
-  cipher: chacha20-ietf-poly1305
-  password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
+  type: vless
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  tls: true
+  servername: qospnctxoflmacqsro.fcloudservices.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   server: 9a7c6ct.msk5.hopnode.icu
   port: 443
   udp: true
@@ -34,8 +57,8 @@ proxies:
     public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
     short-id: 2c88f347d4db6b6c
   servername: 9a7c6ct.msk5.hopnode.icu
-  client-fingerprint: ''
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  client-fingerprint: random
+- name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -44,7 +67,7 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: ios
+  client-fingerprint: random
   network: ws
   ws-opts:
     path: /wsnl
@@ -59,6 +82,8 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -68,5 +93,7 @@ proxy-groups:
   - 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   - 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
+  - 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
 rules:
 - MATCH,PROXIES
