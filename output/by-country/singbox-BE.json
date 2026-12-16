@@ -4,17 +4,81 @@
   },
   "outbounds": [
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇧🇪 比利时 (Belgium) 01 - xiaohe",
-      "server": "vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev",
-      "server_port": 2095,
-      "uuid": "73796e63-0000-4000-8000-000000000008",
-      "transport": {
-        "type": "ws",
-        "path": "/sync",
-        "headers": {
-          "Host": "vqrlof-pwa5a7-onfjlv.zedbazi061.workers.dev"
-        }
+      "server": "82.152.192.21",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 02 - xiaohe",
+      "server": "82.152.192.110",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 03 - xiaohe",
+      "server": "82.152.192.118",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 04 - xiaohe",
+      "server": "188.191.111.8",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 05 - xiaohe",
+      "server": "82.152.192.64",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇪 比利时 (Belgium) 06 - xiaohe",
+      "server": "195.86.42.144",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
       }
     },
     {
@@ -22,14 +86,24 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇧🇪 比利时 (Belgium) 01 - xiaohe"
+        "🇧🇪 比利时 (Belgium) 01 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 02 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 03 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 04 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 05 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 06 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇧🇪 比利时 (Belgium) 01 - xiaohe"
+        "🇧🇪 比利时 (Belgium) 01 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 02 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 03 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 04 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 05 - xiaohe",
+        "🇧🇪 比利时 (Belgium) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
