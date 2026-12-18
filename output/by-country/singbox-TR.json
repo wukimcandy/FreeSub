@@ -4,17 +4,12 @@
   },
   "outbounds": [
     {
-      "type": "vmess",
+      "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 01 - xiaohe",
-      "server": "168.222.66.17",
-      "server_port": 1270,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
+      "server": "185.93.68.214",
+      "server_port": 2053,
+      "method": "2022-blake3-aes-128-gcm",
+      "password": "E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww=="
     },
     {
       "type": "vmess",
@@ -62,7 +57,7 @@
         "server_name": "6eceedt.tr2.safetunn.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -74,10 +69,10 @@
     {
       "type": "shadowsocks",
       "tag": "🇹🇷 土耳其 (Turkey) 05 - xiaohe",
-      "server": "185.93.68.214",
-      "server_port": 2053,
-      "method": "2022-blake3-aes-128-gcm",
-      "password": "E5W+0sixBIscvIY9np/bpw==:cCJCY4W6+uKrFAY9ov92Ww=="
+      "server": "tunel.new.admni.ir",
+      "server_port": 1122,
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdQrwvuiIqPfzoG9nLJvY5LzQH_nIqfi"
     },
     {
       "type": "selector",
