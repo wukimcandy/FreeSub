@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
+  server: 130.49.189.158
+  port: 43558
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: dTCiTFnz/P5Md2FSaBBQGhO5BUxzxfEK15KRrR5d1Ck=
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
   server: 178.130.46.77
   port: 443
   udp: true
@@ -17,7 +24,7 @@ proxies:
     short-id: a0965d38b04e
   servername: www.netlify.com
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
   server: xinnusvpn.duckdns.org
   port: 8443
   udp: true
@@ -26,24 +33,24 @@ proxies:
   tls: true
   servername: xinnusvpn.duckdns.org
   skip-cert-verify: false
-  client-fingerprint: ios
+  client-fingerprint: edge
   network: ws
   ws-opts:
     path: /wsnl
     headers:
       Host: xinnusvpn.duckdns.org
-- name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 168.113.187.116
-  port: 443
+- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  server: 188.130.139.13
+  port: 8506
   udp: true
   type: vless
-  uuid: ecf65acd-ea72-0002-be5f-cd23afb2722f
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
   flow: xtls-rprx-vision
   tls: true
-  servername: files.vpvi.store
+  servername: figuno.karzino-connected.com
   skip-cert-verify: false
-  client-fingerprint: edge
-- name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
+  client-fingerprint: firefox
+- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
   server: 159.194.229.179
   port: 443
   udp: true
@@ -56,23 +63,8 @@ proxies:
     short-id: '00000000'
   servername: static.rutube.ru
   client-fingerprint: firefox
-- name: 🇷🇺 俄罗斯 (Russia) 05 - xiaohe
-  server: cdn.dobrotogether.fun
-  port: 443
-  udp: true
-  type: vless
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: cdn.dobrotogether.fun
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /session-ws
-    headers:
-      Host: cdn.dobrotogether.fun
 - name: 🇷🇺 俄罗斯 (Russia) 06 - xiaohe
-  server: smallyak.com
+  server: 185.86.145.118
   port: 2053
   udp: true
   type: vless
@@ -86,7 +78,7 @@ proxies:
     headers:
       Host: smallyak.com
 - name: 🇷🇺 俄罗斯 (Russia) 07 - xiaohe
-  server: 185.86.145.118
+  server: smallyak.com
   port: 2053
   udp: true
   type: vless
